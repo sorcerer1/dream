@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>DreamCircle – Build Dreams Together</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Header -->
+  <header class="header">
+    <img src="images/logo.svg" alt="DreamCircle Logo" class="logo">
+    <nav>
+      <a href="#how">How It Works</a>
+      <a href="#verify">Verification</a>
+      <a href="#join">Join Now</a>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Build Dreams Together, One Circle at a Time</h1>
+      <p>Join DreamCircle, a decentralized savings network where members contribute, rotate, and fund life-changing dreams — with blockchain transparency and trusted verification.</p>
+      <a href="#join" class="btn">Join DreamCircle</a>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section id="how" class="section">
+    <h2>How It Works</h2>
+    <div class="steps">
+      <div class="step">
+        <img src="images/step1.svg" alt="Step 1">
+        <h3>Verify & Join</h3>
+        <p>Submit ID, SSN/SIN, and bank statement. Verified members can contribute.</p>
+      </div>
+      <div class="step">
+        <img src="images/step2.svg" alt="Step 2">
+        <h3>Contribute</h3>
+        <p>Contribute a minimum of $300 in stablecoins to the circle pool.</p>
+      </div>
+      <div class="step">
+        <img src="images/step3.svg" alt="Step 3">
+        <h3>Rotation</h3>
+        <p>Each month, one member receives the payout, until everyone has a turn.</p>
+      </div>
+      <div class="step">
+        <img src="images/step4.svg" alt="Step 4">
+        <h3>Dream Realized</h3>
+        <p>Use your payout to achieve your dream — car, mortgage, or new beginnings.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Verification -->
+  <section id="verify" class="section dark">
+    <h2>Member Verification</h2>
+    <form id="verifyForm" class="verify-form">
+      <label for="idCard">Upload ID Card:</label>
+      <input type="file" id="idCard" required>
+
+      <label for="ssn">Enter SSN / SIN:</label>
+      <input type="text" id="ssn" required placeholder="XXX-XX-XXXX">
+
+      <label for="bankStatement">Upload Bank Statement:</label>
+      <input type="file" id="bankStatement" required>
+
+      <button type="submit" class="btn">Submit Verification</button>
+    </form>
+    <p class="note">We use bank-level encryption. Your data will never be shared.</p>
+  </section>
+
+  <!-- Join -->
+<section id="join" class="section">
+  <h2>Join DreamCircle</h2>
+  <form id="joinForm">
+    <label for="level">Choose your Level</label>
+    <select id="level" required>
+      <option value="300">Level 1 - $300</option>
+      <option value="400">Level 2 - $400</option>
+      <option value="600">Level 3 - $600</option>
+      <option value="800">Level 4 - $800</option>
+      <option value="1200">Level 5 - $1200</option>
+      <option value="2000">Level 6 - $2000</option>
+    </select>
+
+    <label for="dream">What’s your Dream?</label>
+    <input type="text" id="dream" placeholder="e.g. Buy a Car" required>
+
+    <div class="payment-options">
+      <button type="button" id="connectWallet">💰 Pay with Wallet</button>
+      <button type="button" id="payWithCard">💳 Pay with Card</button>
+    </div>
+  </form>
+
+  <div class="pool">
+    <h3>Community Pool Progress</h3>
+    <p>Total Contributed: <span id="poolTotal">$0</span></p>
+    <div class="progress-bar">
+      <div class="progress" id="poolProgress"></div>
+    </div>
+  </div>
+</section>
+
+<!-- Transak SDK -->
+<script src="https://global.transak.com/sdk/v1.1/widget.js"></script>
+
+  <div class="pool">
+    <h3>Community Pool Progress</h3>
+    <p>Total Contributed: <span id="poolTotal">$0</span></p>
+    <div class="progress-bar">
+      <div class="progress" id="poolProgress"></div>
+    </div>
+  </div>
+</section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 DreamCircle. Decentralized savings for a better tomorrow.</p>
+  </footer>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
